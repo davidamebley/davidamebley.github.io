@@ -24,6 +24,20 @@ These reflections draw on self-assessment inventories, reflective writing, and l
   <li class="activity" id="{{ activity.id }}">
     <h2 class="activity__title">{{ activity.title }}</h2>
     <p class="activity__purpose">{{ activity.focus }}</p>
+    {% if activity.context %}<p class="activity__meta">{{ activity.context }}</p>{% endif %}
+    {% if activity.lesson_plan %}
+    <div class="lesson-plan">
+      <h3 class="lesson-plan__title" id="{{ activity.id }}-plan">{{ activity.lesson_plan.title }}</h3>
+      <ol class="lesson-plan__steps" aria-labelledby="{{ activity.id }}-plan">
+        {% for step in activity.lesson_plan.steps %}
+        <li class="lesson-plan__step">
+          <span class="lesson-plan__time">{{ step.time }}</span>
+          <span class="lesson-plan__detail"><span class="lesson-plan__strategy">{{ step.strategy }}</span> {{ step.activity }}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% endif %}
     <p class="activity__reflection"><span class="activity__label">Reflection:</span> {{ activity.reflection }}</p>
     {% if activity.link %}<p class="activity__link"><a href="{{ base_path }}{{ activity.link.url }}">{{ activity.link.label }}</a></p>{% endif %}
   </li>

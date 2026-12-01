@@ -8,8 +8,11 @@
 #   id         Anchor for the entry on the page (lowercase, hyphenated)
 #   title      Activity name
 #   focus      What the activity examined or produced
+#   context    Optional one-line note on the scope of the activity
 #   reflection Short first-person takeaway
 #   link       Optional related page, with `label` and `url`
+#   lesson_plan Optional lesson outline: `title` and `steps`, each step with
+#              `time`, `strategy` and `activity`. Describe a plan, not a delivered lesson.
 
 activities:
   - id: engaged-teaching-inventory
@@ -38,11 +41,12 @@ activities:
     focus: "An informal self-assessment of how my views relate to major learning theories."
     reflection: "My views aligned most closely with cognitivism, followed by humanism. This prompted me to think about how students process information and how individual needs affect learning. I do not see the inventory as a fixed label or a prescription for every lesson."
 
-  # One activity: the goals, objectives and outcomes draft and its Git lesson sketch.
+  # One activity: the goals, objectives and outcomes draft and its Git lesson outline.
   - id: learning-goals-inventory
-    title: "Learning Goals Inventory"
-    focus: "A software engineering course goal with objectives and outcomes covering life-cycle models, UML, design patterns, secure development, and AI-supported techniques, along with a sketch of a Git version-control lesson."
-    reflection: "Drafting goals, objectives, and outcomes helped me connect what students should understand with what they should be able to demonstrate. The Git lesson sketch reinforced the value of linking explanations to practice."
+    title: "Learning Goals and Course Design"
+    focus: "Developing aligned learning objectives, measurable outcomes, and instructional activities for software engineering."
+    context: "Course goals covered life-cycle models, UML, design patterns, secure development, and AI-supported techniques, with an outline for a Git version-control lesson."
+    reflection: "Designing course objectives and outcomes helped me think more deliberately about what students should be able to demonstrate. I learned to align instruction, practical activities, and assessment with those outcomes rather than treating them as separate parts of a course."
 
   - id: instructor-motivation-quiz
     title: "Instructor Motivation Quiz"
@@ -53,3 +57,27 @@ activities:
     title: "Lecture Style Inventory"
     focus: "An informal self-assessment of my lecture style preferences."
     reflection: "Inspirer was my strongest preference. I recognize this in the way I try to make difficult topics feel approachable, including the spreadsheet lessons I taught in Ghana. I also want encouragement to be accompanied by clear explanations and checks for understanding."
+
+  - id: active-learning-lesson-design
+    title: "Active Learning in Software Engineering"
+    focus: "I designed a lesson that combines short explanations, guided notes, collaborative activities, and practical modeling to introduce software requirements and use case diagrams."
+    context: "Lesson plan: Software Requirements and Use Case Diagrams, a 50-minute lesson designed for CS 200."
+    lesson_plan:
+      title: "Planned lesson structure"
+      steps:
+        - time: "0–5 min"
+          strategy: "Update Your Classmate"
+          activity: "Partner recap of software requirements and user needs."
+        - time: "5–20 min"
+          strategy: "Guided Notes and Lecturette"
+          activity: "Introduce functional and non-functional requirements using a course registration example."
+        - time: "20–25 min"
+          strategy: "Think-Pair-Share"
+          activity: "Identify two functional requirements, discuss with a partner, and share."
+        - time: "25–40 min"
+          strategy: "Guided Notes and Lecturette"
+          activity: "Explain actors, use cases, and system boundaries. Model a diagram and have students complete a partial diagram."
+        - time: "40–50 min"
+          strategy: "Lecture Wrapper"
+          activity: "Review and exit question: identify one actor, two use cases, and one non-functional requirement."
+    reflection: "Designing this lesson reinforced the importance of balancing explanation with student participation. Using a familiar software system helps connect abstract concepts to practical problems, while peer discussion and a closing assessment provide opportunities to identify misunderstandings."

@@ -568,6 +568,50 @@ html[data-theme="light"] .theme-toggle .theme-toggle__icon--to-dark {
   }
 }
 
+// Optional lesson outline inside an activity: time beside each step, wrapping on narrow screens
+.lesson-plan {
+  margin: 0.75em 0 0;
+}
+
+.page__content .lesson-plan__title {
+  margin: 0 0 0.35em;
+  padding: 0;
+  border: 0;
+  font-family: $sans-serif;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+.page__content .lesson-plan__steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9em;
+}
+
+.page__content .lesson-plan__step {
+  display: grid;
+  grid-template-columns: 5.5em minmax(0, 1fr);
+  gap: 0 0.75em;
+  margin: 0;
+  padding: 0.45em 0;
+  border-top: 1px solid var(--global-border-color);
+  line-height: 1.45;
+}
+
+.lesson-plan__time {
+  color: var(--global-text-color-light);
+  font-family: $sans-serif;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.lesson-plan__strategy {
+  display: block;
+  font-weight: 600;
+}
+
 /*
    Teaching demonstration feedback
    ========================================================================== */

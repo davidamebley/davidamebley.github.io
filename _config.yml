@@ -24,9 +24,9 @@ author:
   # Biographic information
   # Headshot: leave avatar blank to show the initials placeholder, or set it to a file in /images/
   # (e.g. "headshot.jpg"). See README.md, "Adding the headshot".
-  avatar           :
-  avatar_alt       : "Headshot of David Amebley"
-  avatar_position  : "50% 35%" # CSS object-position used when cropping the photo to a circle
+  avatar           : "headshot.jpg"
+  avatar_alt       : "Portrait of David Amebley"
+  avatar_position  : "50% 50%" # CSS object-position used when cropping the photo to a circle
   initials         : "DA"
   name             : "David Amebley"
   pronouns         : # example: "she/her"

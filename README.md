@@ -82,8 +82,8 @@ after editing `_config.yml`.
 | `_sass/theme/_slate_dark.scss` | Dark color theme (the default) |
 | `_sass/theme/_slate_light.scss` | Light color theme, typography and shared theme settings |
 | `_sass/layout/_site.scss` | Site-specific components and accessibility styles |
-| `images/` | Favicons (rendered from `favicon.svg`) and, later, the headshot |
-| `.github/workflows/jekyll.yml` | GitHub Pages build and deploy workflow (not yet in use) |
+| `images/` | Favicons (rendered from `favicon.svg`) and the headshot (`headshot.jpg`) |
+| `.github/workflows/jekyll.yml` | GitHub Pages build and deploy workflow (runs on every push to `main`) |
 
 ## Updating the website
 
@@ -115,8 +115,8 @@ home page and `highlight: true` for the accent border. Change a status (for exam
 3. Validate: run `JEKYLL_ENV=production bundle exec jekyll build` and work through the quality and
    accessibility checklists below.
 4. Commit with a short, factual message.
-5. Push to GitHub once GitHub Pages hosting is configured; the workflow in `.github/workflows/jekyll.yml`
-   then builds and publishes the site.
+5. Push to `main`; the workflow in `.github/workflows/jekyll.yml` then builds and publishes the site
+   to GitHub Pages.
 
 **Files:** downloadable documents (e.g. a CV PDF) go in `files/` and are linked as `/files/<name>.pdf`.
 Only add documents approved for publication, and check them against the accessibility checklist.
@@ -125,7 +125,9 @@ to this repository. `.gitignore` excludes `/private/`, Word documents and `.env`
 
 ## Adding the headshot
 
-1. Save a square-ish photo (at least 400×400 px, JPEG or WebP, ideally under 200 KB) as `images/headshot.jpg`.
+1. Save a square photo (800×800 px JPEG, ideally under 200 KB, with embedded metadata removed) as
+   `images/headshot.jpg`. Keep the original high-resolution photo out of version control (for example
+   in the gitignored `local/` folder).
 2. In `_config.yml`, set `author.avatar: "headshot.jpg"`.
 3. If the face is not centered in the circular crop, adjust `author.avatar_position`
    (a CSS `object-position`, e.g. `"50% 30%"` moves the crop up).
