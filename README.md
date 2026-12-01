@@ -191,24 +191,24 @@ actually completed, with its `id` (the in-page anchor), focus, and a short `refl
 notes at the top of the file). Do not publish scores, grades or evaluation results. Keep supporting
 material, and any notes about it, outside the repository.
 
-## Adding the teaching demonstration video
+## Teaching demonstration video
 
-The placeholder is in `_pages/teaching/demonstration.md` (the `<figure class="video-slot">` block).
-When the video is final, replace the placeholder `<div>` with the embed, keeping the 16:9 frame:
+The recording is embedded in `_pages/teaching/demonstration.md` with a native `<video>` player
+(no autoplay, `preload="none"`, an English caption track and a collapsible transcript). Its files:
 
-```html
-<figure class="video-slot">
-  <div style="aspect-ratio: 16 / 9;">
-    <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Teaching demonstration: TOPIC"
-            width="100%" height="100%" style="border:0" loading="lazy"
-            allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-  </div>
-  <figcaption>Short description of the demonstration.</figcaption>
-</figure>
-```
+| File | Purpose |
+|---|---|
+| `files/pck-teaching-demonstration.mp4` | Web version: H.264/AAC MP4 with fast start, 1112×720 |
+| `files/pck-teaching-demonstration-poster.jpg` | Poster frame shown before playback |
+| `files/pck-teaching-demonstration.en.vtt` | English captions (generated) |
+| `_includes/pck-demonstration-transcript.html` | Descriptive transcript (generated) |
 
-Provide edited captions and a transcript link before publishing, and update the placeholder text
-that says the recording is not available.
+The captions and transcript are generated from a plain-text review file,
+`local/pck-captions/caption-review.txt`, which stays out of Git with the original recording. Edit the
+text there, then run `python3 local/pck-captions/source.py`. Draft markers remain until that file
+says `STATUS: VERIFIED`.
+Keep the original recording and any intermediate files in `local/`, which is ignored by Git and
+excluded from the Jekyll build.
 
 ## Color themes
 

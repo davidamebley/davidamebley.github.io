@@ -635,46 +635,94 @@ html[data-theme="light"] .theme-toggle .theme-toggle__icon--to-dark {
   }
 }
 
+// Named attribution: name, role, and context on separate lines
+.feedback-quote__name,
+.feedback-quote__detail {
+  display: block;
+}
+
+.feedback-quote__name {
+  font-weight: 600;
+}
+
+.feedback-quote__detail {
+  font-size: 0.9em;
+}
+
 /*
-   Teaching demonstration video placeholder (16:9)
+   Teaching demonstration recording and transcript
    ========================================================================== */
 
 .video-slot {
   margin: 1.5em 0;
-}
 
-.video-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  padding: 1.5em;
-  border: 2px dashed var(--global-dark-border-color);
-  border-radius: $border-radius;
-  background: var(--global-surface-color);
-  text-align: center;
-
-  .fa-video {
-    margin-bottom: 0.4em;
-    color: var(--global-base-color);
-    font-size: 2rem;
+  figcaption {
+    margin-top: 0.5em;
+    color: var(--global-text-color-light);
+    font-family: $sans-serif;
+    font-size: $type-size-6;
   }
 }
 
-.video-placeholder__title {
-  margin: 0;
-  font-family: $header-font-family;
-  font-size: $type-size-4;
-  font-weight: 700;
+.demo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1112 / 720;
+  border-radius: $border-radius;
+  background: #000;
 }
 
-.video-placeholder__text {
-  max-width: 32em;
-  margin: 0.5em 0 0;
+.transcript {
+  margin: 0 0 2em;
+  border: 1px solid var(--global-border-color);
+  border-radius: $border-radius;
+
+  > summary {
+    padding: 0.6em 0.9em;
+    font-family: $sans-serif;
+    font-size: $type-size-6;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  &[open] > summary {
+    border-bottom: 1px solid var(--global-border-color);
+  }
+}
+
+.transcript__body {
+  padding: 0.25em 0.9em 0.5em;
+  font-size: 0.9em;
+
+  p {
+    margin: 0.75em 0;
+  }
+}
+
+.transcript__time {
+  margin-right: 0.35em;
   color: var(--global-text-color-light);
-  font-size: $type-size-6;
+  font-family: $sans-serif;
+  font-size: 0.85em;
+  font-variant-numeric: tabular-nums;
+}
+
+.transcript__visual,
+.transcript__sound {
+  padding-left: 0.75em;
+  border-left: 3px solid var(--global-border-color);
+  color: var(--global-text-color-light);
+}
+
+.transcript__label {
+  font-weight: 600;
+}
+
+.transcript__draft {
+  padding: 0.5em 0.75em;
+  border: 1px dashed var(--global-text-color-light);
+  border-radius: $border-radius;
 }
 
 /*
