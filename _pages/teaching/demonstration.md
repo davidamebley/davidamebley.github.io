@@ -9,7 +9,7 @@ author_profile: true
 
 <p class="activity__meta"><time datetime="2026-09-01">September 1, 2026</time></p>
 
-I presented a short lesson on pedagogical content knowledge (PCK) to peers and an instructor, focusing on how subject knowledge and teaching strategies come together in instruction. The session included opportunities for questions and participation.
+I presented a short lesson on pedagogical content knowledge (PCK) to peers and the course instructor. The lesson centered on how subject knowledge and teaching strategies come together in instruction. I also provided opportunities for questions and participation.
 
 ## Recording
 
@@ -44,7 +44,7 @@ Her feedback highlighted my teaching presence, engagement with the class, and kn
 
 ## Peer feedback
 
-Peers who attended the lesson also gave written feedback. Their comments most often mentioned interaction with the class, confidence, and student involvement. Their suggestions focused on time management and pacing, more visually engaging slides, and moving around the classroom.
+Peers who attended the lesson also gave written feedback. Their comments most often mentioned interaction with the class, confidence, and student involvement. Their suggestions were mainly about time management and pacing, more visually engaging slides, and moving around the classroom.
 
 <figure class="feedback-quote">
   <blockquote><p>Strong connection with students.</p></blockquote>
@@ -58,4 +58,4 @@ Peers who attended the lesson also gave written feedback. Their comments most of
 
 ## Reflection and next steps
 
-The feedback affirmed the value of interaction in my teaching. It also pointed to pacing, visual design, and classroom movement as areas I can improve. For future short lessons, I want to prioritize fewer key ideas, manage time carefully, use visuals more deliberately, and move around the room more.
+The feedback affirmed the value of interaction in my teaching. It also pointed to pacing, visual design, and classroom movement as areas I can improve. For future short lessons, I want to prioritize fewer key ideas, manage time carefully, use visuals more deliberately, and move around the room less.
