@@ -58,4 +58,4 @@ Peers who attended the lesson also gave written feedback. Their comments most of
 
 ## Reflection and next steps
 
-The feedback affirmed the value of interaction in my teaching. It also pointed to pacing, visual design, and classroom movement as areas I can improve. For future short lessons, I want to prioritize fewer key ideas, manage time carefully, use visuals more deliberately, and move around the room less.
+The feedback affirmed the value of interaction in my teaching. It also pointed to pacing, visual design, and classroom movement as areas I can improve. For future short lessons, I want to prioritize fewer key ideas, manage time carefully, use visuals more deliberately, and make more purposeful use of the classroom space.
